@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-02T22:00:05Z",
-  "updated_at_jst": "2026-12-03 07:00",
+  "updated_at": "2026-12-04T01:27:00Z",
+  "updated_at_jst": "2026-12-04 10:27",
   "status": "ok",
   "values": {
-    "vix": 18.38,
-    "vixChange": -2.77,
-    "spDeviation": 0.53,
-    "nasdaqDeviation": -2.74,
+    "vix": 18.46,
+    "vixChange": -2.37,
+    "spDeviation": 0.56,
+    "nasdaqDeviation": -1.92,
     "us10y": 4.93,
     "us10yChange": -1,
-    "usdjpy": 161.36,
+    "usdjpy": 160.35,
     "creditTrend": -0.39,
     "realYield": 2.78,
     "yieldCurve": 0.19,
-    "oilDeviation": -1.7,
-    "fearGreed": 32.43,
-    "fearGreedChange": 13.04
+    "oilDeviation": -5.37,
+    "fearGreed": 47.17,
+    "fearGreedChange": 23.63
   },
   "derived": {
-    "vixChange5d": -9.91,
-    "vixChange10d": -6.18,
-    "vixDrawdownFrom10dHigh": -48.79,
-    "vixDrawdownFrom20dHigh": -48.79,
-    "sp500Change5d": 2.78,
-    "sp500Change10d": 0.83,
-    "nasdaq100Change5d": 4.4,
-    "nasdaq100Change10d": 1.35,
+    "vixChange5d": -8.34,
+    "vixChange10d": -9.98,
+    "vixDrawdownFrom10dHigh": -48.57,
+    "vixDrawdownFrom20dHigh": -48.57,
+    "sp500Change5d": 3.11,
+    "sp500Change10d": 1.12,
+    "nasdaq100Change5d": 6,
+    "nasdaq100Change10d": 1.82,
     "sp500NoNewLow3d": true,
     "nasdaq100NoNewLow3d": true,
     "creditTrend5d": 1.23,
     "creditTrend10d": -0.39,
     "creditTrend20d": -0.02,
     "creditDrawdownFrom20dHigh": -1.2,
-    "usdJpyChange5d": 1.28,
-    "usdJpyChange20d": 1.97,
-    "goldChange20d": -6.46,
-    "oilChange20d": -8.96,
+    "usdJpyChange5d": 0.68,
+    "usdJpyChange20d": 1.19,
+    "goldChange20d": -7.69,
+    "oilChange20d": -4.32,
     "qqqSpyChange5d": 1.58,
     "qqqSpyChange20d": -0.74,
     "selectiveDefenseActive": false,
@@ -51,30 +51,29 @@
     "rspSpyChange5d": -0.14
   },
   "scores": {
-    "panicScore": 23,
-    "peakOutScore": 74,
+    "panicScore": 17,
+    "peakOutScore": 76,
     "preCrashRiskScore": 27,
     "rateBearScore": 45,
     "creditStressScore": 36
   },
   "regime": {
-    "key": "neutral",
-    "current": "中立・維持",
-    "positionJudgment": "維持",
-    "positionSizeHint": "強い方向感は限定的",
+    "key": "constructive",
+    "current": "健全な回復",
+    "positionJudgment": "やや拡大",
+    "positionSizeHint": "短期の回復候補。通常より小さく分割",
     "reasons": [
-      "3軸判定では強い方向感が限定的です。"
+      "3軸判定で過熱が低く、回復度が優勢です。"
     ],
     "warnings": []
   },
   "guardrails": {
-    "addPermission": "normal",
-    "trimPermission": "cautious",
-    "mainLabel": "通常維持",
+    "addPermission": "cautious",
+    "trimPermission": "allowed",
+    "mainLabel": "小さく打診まで",
     "confidence": "high",
     "reasons": [
-      "通常ペース可。ただし既存ルールと対象ETFのトレンド確認を優先します。",
-      "悲観が強く、縮小は小さく分ける局面です。"
+      "回復局面でも金利圧力が残り、Nasdaq優位も弱いため追加は小さくします。"
     ],
     "warnings": []
   },
@@ -82,22 +81,22 @@
     "vix": {
       "series": "YAHOO:^VIX",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "vixChange": {
       "series": "YAHOO:^VIX",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "spDeviation": {
       "series": "YAHOO:^GSPC",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "nasdaqDeviation": {
       "series": "YAHOO:^NDX",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "us10y": {
       "series": "TREASURY_YIELD_CURVE:10 Yr",
@@ -112,7 +111,7 @@
     "usdjpy": {
       "series": "USDJPY_ECB_REFERENCE",
       "source": "Frankfurter",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "creditTrend": {
       "series": "YAHOO:HYG/IEF 200d deviation",
@@ -132,17 +131,17 @@
     "oilDeviation": {
       "series": "YAHOO:CL=F",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
     },
     "fearGreed": {
       "series": "CNN_FEAR_GREED",
       "source": "CNN",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     "fearGreedChange": {
       "series": "CNN_FEAR_GREED",
       "source": "CNN",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     }
   },
   "warnings": [

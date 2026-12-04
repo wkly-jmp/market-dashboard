@@ -1,152 +1,5 @@
 [
   {
-    "updated_at": "2026-10-22T05:19:12Z",
-    "updated_at_jst": "2026-10-22 14:19",
-    "values": {
-      "vix": 16.68,
-      "vixChange": 1.81,
-      "spDeviation": 6.49,
-      "nasdaqDeviation": 7.26,
-      "us10y": 5.13,
-      "us10yChange": 17,
-      "usdjpy": 157.88,
-      "creditTrend": 0.7,
-      "realYield": 2.76,
-      "yieldCurve": 0.32,
-      "oilDeviation": 16.28,
-      "fearGreed": 31.31,
-      "fearGreedChange": -3.71
-    },
-    "sources": {
-      "vix": {
-        "series": "YAHOO:^VIX",
-        "source": "Yahoo Finance",
-        "date": "2026-10-21"
-      },
-      "vixChange": {
-        "series": "YAHOO:^VIX",
-        "source": "Yahoo Finance",
-        "date": "2026-10-21"
-      },
-      "spDeviation": {
-        "series": "YAHOO:^GSPC",
-        "source": "Yahoo Finance",
-        "date": "2026-10-21"
-      },
-      "nasdaqDeviation": {
-        "series": "YAHOO:^NDX",
-        "source": "Yahoo Finance",
-        "date": "2026-10-21"
-      },
-      "us10y": {
-        "series": "TREASURY_YIELD_CURVE:10 Yr",
-        "source": "U.S. Treasury",
-        "date": "2026-10-21"
-      },
-      "us10yChange": {
-        "series": "TREASURY_YIELD_CURVE:10 Yr",
-        "source": "U.S. Treasury",
-        "date": "2026-10-21"
-      },
-      "usdjpy": {
-        "series": "USDJPY_ECB_REFERENCE",
-        "source": "Frankfurter",
-        "date": "2026-10-21"
-      },
-      "creditTrend": {
-        "series": "YAHOO:HYG/IEF 200d deviation",
-        "source": "Yahoo Finance",
-        "date": "2026-10-21"
-      },
-      "realYield": {
-        "series": "TREASURY_REAL_YIELD_CURVE:10 Yr",
-        "source": "U.S. Treasury",
-        "date": "2026-10-21"
-      },
-      "yieldCurve": {
-        "series": "TREASURY_YIELD_CURVE:10 Yr-2 Yr",
-        "source": "U.S. Treasury",
-        "date": "2026-10-21"
-      },
-      "oilDeviation": {
-        "series": "YAHOO:CL=F",
-        "source": "Yahoo Finance",
-        "date": "2026-10-22"
-      },
-      "fearGreed": {
-        "series": "CNN_FEAR_GREED",
-        "source": "CNN",
-        "date": "2026-10-22"
-      },
-      "fearGreedChange": {
-        "series": "CNN_FEAR_GREED",
-        "source": "CNN",
-        "date": "2026-10-22"
-      }
-    },
-    "derived": {
-      "vixChange5d": -0.19,
-      "vixChange10d": 1.6,
-      "vixDrawdownFrom10dHigh": -16.56,
-      "vixDrawdownFrom20dHigh": -16.56,
-      "sp500Change5d": 0.5,
-      "sp500Change10d": -0.57,
-      "nasdaq100Change5d": -0.43,
-      "nasdaq100Change10d": -4.29,
-      "sp500NoNewLow3d": true,
-      "nasdaq100NoNewLow3d": true,
-      "creditTrend5d": -0.36,
-      "creditTrend10d": -1.5,
-      "creditTrend20d": -1.48,
-      "creditDrawdownFrom20dHigh": -1.76,
-      "usdJpyChange5d": -0.36,
-      "usdJpyChange20d": -0.03,
-      "goldChange20d": -4.46,
-      "oilChange20d": 4.52,
-      "qqqSpyChange5d": -0.96,
-      "qqqSpyChange20d": -2.83,
-      "selectiveDefenseActive": false,
-      "selectiveDefenseRisk": false,
-      "selectiveDefenseBadCount": 0,
-      "selectiveDefenseRiskDays": 0,
-      "selectivePriceRisk": false,
-      "selectiveVolatilityRisk": false,
-      "selectiveCreditRisk": false,
-      "selectiveBreadthRisk": false,
-      "sp500Drawdown20d": -0.79,
-      "vixTermRatio": 0.89,
-      "rspSpyChange5d": 1.68
-    },
-    "scores": {
-      "panicScore": 27,
-      "peakOutScore": 53,
-      "preCrashRiskScore": 36,
-      "rateBearScore": 57,
-      "creditStressScore": 40
-    },
-    "regime": {
-      "key": "risk_on",
-      "current": "通常のリスクオン",
-      "positionJudgment": "維持",
-      "positionSizeHint": "追いかけすぎに注意しながら維持",
-      "reasons": [
-        "3軸判定で市場環境は比較的安定しています。"
-      ],
-      "warnings": []
-    },
-    "guardrails": {
-      "addPermission": "cautious",
-      "trimPermission": "cautious",
-      "mainLabel": "慎重維持",
-      "confidence": "high",
-      "reasons": [
-        "悲観が強い一方、底打ち確認が不足しています。",
-        "悲観が強く、縮小は小さく分ける局面です。"
-      ],
-      "warnings": []
-    }
-  },
-  {
     "updated_at": "2026-10-23T05:18:44Z",
     "updated_at_jst": "2026-10-23 14:18",
     "values": {
@@ -4448,6 +4301,152 @@
       "reasons": [
         "通常ペース可。ただし既存ルールと対象ETFのトレンド確認を優先します。",
         "悲観が強く、縮小は小さく分ける局面です。"
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "updated_at": "2026-12-04T01:27:00Z",
+    "updated_at_jst": "2026-12-04 10:27",
+    "values": {
+      "vix": 18.46,
+      "vixChange": -2.37,
+      "spDeviation": 0.56,
+      "nasdaqDeviation": -1.92,
+      "us10y": 4.93,
+      "us10yChange": -1,
+      "usdjpy": 160.35,
+      "creditTrend": -0.39,
+      "realYield": 2.78,
+      "yieldCurve": 0.19,
+      "oilDeviation": -5.37,
+      "fearGreed": 47.17,
+      "fearGreedChange": 23.63
+    },
+    "sources": {
+      "vix": {
+        "series": "YAHOO:^VIX",
+        "source": "Yahoo Finance",
+        "date": "2026-12-03"
+      },
+      "vixChange": {
+        "series": "YAHOO:^VIX",
+        "source": "Yahoo Finance",
+        "date": "2026-12-03"
+      },
+      "spDeviation": {
+        "series": "YAHOO:^GSPC",
+        "source": "Yahoo Finance",
+        "date": "2026-12-03"
+      },
+      "nasdaqDeviation": {
+        "series": "YAHOO:^NDX",
+        "source": "Yahoo Finance",
+        "date": "2026-12-03"
+      },
+      "us10y": {
+        "series": "TREASURY_YIELD_CURVE:10 Yr",
+        "source": "U.S. Treasury (previous value)",
+        "date": "2026-11-30"
+      },
+      "us10yChange": {
+        "series": "TREASURY_YIELD_CURVE:10 Yr",
+        "source": "U.S. Treasury (previous value)",
+        "date": "2026-11-30"
+      },
+      "usdjpy": {
+        "series": "USDJPY_ECB_REFERENCE",
+        "source": "Frankfurter",
+        "date": "2026-12-03"
+      },
+      "creditTrend": {
+        "series": "YAHOO:HYG/IEF 200d deviation",
+        "source": "Yahoo Finance",
+        "date": "2026-12-02"
+      },
+      "realYield": {
+        "series": "TREASURY_REAL_YIELD_CURVE:10 Yr",
+        "source": "U.S. Treasury (previous value)",
+        "date": "2026-11-30"
+      },
+      "yieldCurve": {
+        "series": "TREASURY_YIELD_CURVE:10 Yr-2 Yr",
+        "source": "U.S. Treasury (previous value)",
+        "date": "2026-11-30"
+      },
+      "oilDeviation": {
+        "series": "YAHOO:CL=F",
+        "source": "Yahoo Finance",
+        "date": "2026-12-04"
+      },
+      "fearGreed": {
+        "series": "CNN_FEAR_GREED",
+        "source": "CNN",
+        "date": "2026-12-03"
+      },
+      "fearGreedChange": {
+        "series": "CNN_FEAR_GREED",
+        "source": "CNN",
+        "date": "2026-12-03"
+      }
+    },
+    "derived": {
+      "vixChange5d": -8.34,
+      "vixChange10d": -9.98,
+      "vixDrawdownFrom10dHigh": -48.57,
+      "vixDrawdownFrom20dHigh": -48.57,
+      "sp500Change5d": 3.11,
+      "sp500Change10d": 1.12,
+      "nasdaq100Change5d": 6,
+      "nasdaq100Change10d": 1.82,
+      "sp500NoNewLow3d": true,
+      "nasdaq100NoNewLow3d": true,
+      "creditTrend5d": 1.23,
+      "creditTrend10d": -0.39,
+      "creditTrend20d": -0.02,
+      "creditDrawdownFrom20dHigh": -1.2,
+      "usdJpyChange5d": 0.68,
+      "usdJpyChange20d": 1.19,
+      "goldChange20d": -7.69,
+      "oilChange20d": -4.32,
+      "qqqSpyChange5d": 1.58,
+      "qqqSpyChange20d": -0.74,
+      "selectiveDefenseActive": false,
+      "selectiveDefenseRisk": false,
+      "selectiveDefenseBadCount": 0,
+      "selectiveDefenseRiskDays": 0,
+      "selectivePriceRisk": false,
+      "selectiveVolatilityRisk": false,
+      "selectiveCreditRisk": false,
+      "selectiveBreadthRisk": false,
+      "sp500Drawdown20d": -3.74,
+      "vixTermRatio": 0.91,
+      "rspSpyChange5d": -0.14
+    },
+    "scores": {
+      "panicScore": 17,
+      "peakOutScore": 76,
+      "preCrashRiskScore": 27,
+      "rateBearScore": 45,
+      "creditStressScore": 36
+    },
+    "regime": {
+      "key": "constructive",
+      "current": "健全な回復",
+      "positionJudgment": "やや拡大",
+      "positionSizeHint": "短期の回復候補。通常より小さく分割",
+      "reasons": [
+        "3軸判定で過熱が低く、回復度が優勢です。"
+      ],
+      "warnings": []
+    },
+    "guardrails": {
+      "addPermission": "cautious",
+      "trimPermission": "allowed",
+      "mainLabel": "小さく打診まで",
+      "confidence": "high",
+      "reasons": [
+        "回復局面でも金利圧力が残り、Nasdaq優位も弱いため追加は小さくします。"
       ],
       "warnings": []
     }
