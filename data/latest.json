@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-04T01:27:00Z",
-  "updated_at_jst": "2026-12-04 10:27",
+  "updated_at": "2026-12-05T08:23:45Z",
+  "updated_at_jst": "2026-12-05 17:23",
   "status": "ok",
   "values": {
-    "vix": 18.46,
-    "vixChange": -2.37,
-    "spDeviation": 0.56,
-    "nasdaqDeviation": -1.92,
-    "us10y": 4.93,
-    "us10yChange": -1,
-    "usdjpy": 160.35,
-    "creditTrend": -0.39,
-    "realYield": 2.78,
-    "yieldCurve": 0.19,
-    "oilDeviation": -5.37,
-    "fearGreed": 47.17,
-    "fearGreedChange": 23.63
+    "vix": 21.67,
+    "vixChange": 5.06,
+    "spDeviation": -0.95,
+    "nasdaqDeviation": -4.5,
+    "us10y": 5.08,
+    "us10yChange": 13,
+    "usdjpy": 161.05,
+    "creditTrend": -0.88,
+    "realYield": 2.95,
+    "yieldCurve": 0.22,
+    "oilDeviation": -6.76,
+    "fearGreed": 39.83,
+    "fearGreedChange": 5.66
   },
   "derived": {
-    "vixChange5d": -8.34,
-    "vixChange10d": -9.98,
-    "vixDrawdownFrom10dHigh": -48.57,
-    "vixDrawdownFrom20dHigh": -48.57,
-    "sp500Change5d": 3.11,
-    "sp500Change10d": 1.12,
-    "nasdaq100Change5d": 6,
-    "nasdaq100Change10d": 1.82,
+    "vixChange5d": -2.14,
+    "vixChange10d": -14.22,
+    "vixDrawdownFrom10dHigh": -23.4,
+    "vixDrawdownFrom20dHigh": -39.62,
+    "sp500Change5d": -0.01,
+    "sp500Change10d": 1.69,
+    "nasdaq100Change5d": 0.63,
+    "nasdaq100Change10d": 1.43,
     "sp500NoNewLow3d": true,
     "nasdaq100NoNewLow3d": true,
-    "creditTrend5d": 1.23,
-    "creditTrend10d": -0.39,
+    "creditTrend5d": 0.52,
+    "creditTrend10d": -0.3,
     "creditTrend20d": -0.02,
-    "creditDrawdownFrom20dHigh": -1.2,
-    "usdJpyChange5d": 0.68,
-    "usdJpyChange20d": 1.19,
-    "goldChange20d": -7.69,
-    "oilChange20d": -4.32,
-    "qqqSpyChange5d": 1.58,
-    "qqqSpyChange20d": -0.74,
+    "creditDrawdownFrom20dHigh": -1.68,
+    "usdJpyChange5d": 0.95,
+    "usdJpyChange20d": 1.72,
+    "goldChange20d": -8.03,
+    "oilChange20d": -8.14,
+    "qqqSpyChange5d": 0.56,
+    "qqqSpyChange20d": 1.82,
     "selectiveDefenseActive": false,
     "selectiveDefenseRisk": false,
     "selectiveDefenseBadCount": 0,
@@ -46,24 +46,24 @@
     "selectiveVolatilityRisk": false,
     "selectiveCreditRisk": false,
     "selectiveBreadthRisk": false,
-    "sp500Drawdown20d": -3.74,
-    "vixTermRatio": 0.91,
-    "rspSpyChange5d": -0.14
+    "sp500Drawdown20d": -4.23,
+    "vixTermRatio": 0.96,
+    "rspSpyChange5d": 0.67
   },
   "scores": {
-    "panicScore": 17,
-    "peakOutScore": 76,
+    "panicScore": 31,
+    "peakOutScore": 67,
     "preCrashRiskScore": 27,
-    "rateBearScore": 45,
+    "rateBearScore": 55,
     "creditStressScore": 36
   },
   "regime": {
-    "key": "constructive",
-    "current": "健全な回復",
-    "positionJudgment": "やや拡大",
-    "positionSizeHint": "短期の回復候補。通常より小さく分割",
+    "key": "caution",
+    "current": "警戒・様子見",
+    "positionJudgment": "維持",
+    "positionSizeHint": "悪化が止まるまで無理に増やさない",
     "reasons": [
-      "3軸判定で過熱が低く、回復度が優勢です。"
+      "3軸判定でストレスが残り、回復確認が弱いです。"
     ],
     "warnings": []
   },
@@ -73,7 +73,7 @@
     "mainLabel": "小さく打診まで",
     "confidence": "high",
     "reasons": [
-      "回復局面でも金利圧力が残り、Nasdaq優位も弱いため追加は小さくします。"
+      "現行局面は追加を急がない判定です。"
     ],
     "warnings": []
   },
@@ -81,52 +81,52 @@
     "vix": {
       "series": "YAHOO:^VIX",
       "source": "Yahoo Finance",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "vixChange": {
       "series": "YAHOO:^VIX",
       "source": "Yahoo Finance",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "spDeviation": {
       "series": "YAHOO:^GSPC",
       "source": "Yahoo Finance",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "nasdaqDeviation": {
       "series": "YAHOO:^NDX",
       "source": "Yahoo Finance",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "us10y": {
       "series": "TREASURY_YIELD_CURVE:10 Yr",
-      "source": "U.S. Treasury (previous value)",
-      "date": "2026-11-30"
+      "source": "U.S. Treasury",
+      "date": "2026-12-03"
     },
     "us10yChange": {
       "series": "TREASURY_YIELD_CURVE:10 Yr",
-      "source": "U.S. Treasury (previous value)",
-      "date": "2026-11-30"
+      "source": "U.S. Treasury",
+      "date": "2026-12-03"
     },
     "usdjpy": {
       "series": "USDJPY_ECB_REFERENCE",
       "source": "Frankfurter",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "creditTrend": {
       "series": "YAHOO:HYG/IEF 200d deviation",
       "source": "Yahoo Finance",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
     },
     "realYield": {
       "series": "TREASURY_REAL_YIELD_CURVE:10 Yr",
-      "source": "U.S. Treasury (previous value)",
-      "date": "2026-11-30"
+      "source": "U.S. Treasury",
+      "date": "2026-12-03"
     },
     "yieldCurve": {
       "series": "TREASURY_YIELD_CURVE:10 Yr-2 Yr",
-      "source": "U.S. Treasury (previous value)",
-      "date": "2026-11-30"
+      "source": "U.S. Treasury",
+      "date": "2026-12-03"
     },
     "oilDeviation": {
       "series": "YAHOO:CL=F",
@@ -136,16 +136,13 @@
     "fearGreed": {
       "series": "CNN_FEAR_GREED",
       "source": "CNN",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "fearGreedChange": {
       "series": "CNN_FEAR_GREED",
       "source": "CNN",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
-  "warnings": [
-    "Treasury nominal rates fetch failed; using previous values: HTTP Error 404: Not Found",
-    "Treasury real yields fetch failed; using previous values: HTTP Error 404: Not Found"
-  ]
+  "warnings": []
 }
