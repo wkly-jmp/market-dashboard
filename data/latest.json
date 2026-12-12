@@ -1,71 +1,69 @@
 {
-  "updated_at": "2026-12-11T15:44:07Z",
-  "updated_at_jst": "2026-12-12 00:44",
+  "updated_at": "2026-12-12T15:03:23Z",
+  "updated_at_jst": "2026-12-13 00:03",
   "status": "ok",
   "values": {
-    "vix": 24.92,
-    "vixChange": 7.43,
-    "spDeviation": -4.05,
-    "nasdaqDeviation": -7.12,
-    "us10y": 4.93,
-    "us10yChange": -5,
+    "vix": 23.25,
+    "vixChange": 5.76,
+    "spDeviation": -4.18,
+    "nasdaqDeviation": -6.69,
+    "us10y": 4.88,
+    "us10yChange": -10,
     "usdjpy": 161.2,
-    "creditTrend": -2.37,
-    "realYield": 2.8,
-    "yieldCurve": 0.15,
-    "oilDeviation": -14.75,
-    "fearGreed": 24.26,
-    "fearGreedChange": -11.69
+    "creditTrend": -2.11,
+    "realYield": 2.79,
+    "yieldCurve": 0.14,
+    "oilDeviation": -13.8,
+    "fearGreed": 24.46,
+    "fearGreedChange": -11.49
   },
   "derived": {
-    "vixChange5d": 3.25,
-    "vixChange10d": 1.11,
-    "vixDrawdownFrom10dHigh": -4.99,
-    "vixDrawdownFrom20dHigh": -30.57,
-    "sp500Change5d": -3.04,
-    "sp500Change10d": -3.05,
-    "nasdaq100Change5d": -2.62,
-    "nasdaq100Change10d": -2.01,
+    "vixChange5d": 1.58,
+    "vixChange10d": -0.56,
+    "vixDrawdownFrom10dHigh": -11.36,
+    "vixDrawdownFrom20dHigh": -35.22,
+    "sp500Change5d": -3.16,
+    "sp500Change10d": -3.17,
+    "nasdaq100Change5d": -2.17,
+    "nasdaq100Change10d": -1.55,
     "sp500NoNewLow3d": true,
     "nasdaq100NoNewLow3d": true,
-    "creditTrend5d": -1.49,
-    "creditTrend10d": -0.99,
-    "creditTrend20d": -3.02,
-    "creditDrawdownFrom20dHigh": -3.15,
+    "creditTrend5d": -1.23,
+    "creditTrend10d": -0.72,
+    "creditTrend20d": -2.76,
+    "creditDrawdownFrom20dHigh": -2.89,
     "usdJpyChange5d": 0.09,
     "usdJpyChange20d": 0.75,
-    "goldChange20d": -4.08,
-    "oilChange20d": -13.97,
-    "qqqSpyChange5d": 0.42,
-    "qqqSpyChange20d": -0.7,
+    "goldChange20d": -3.64,
+    "oilChange20d": -13,
+    "qqqSpyChange5d": 1.05,
+    "qqqSpyChange20d": -0.08,
     "selectiveDefenseActive": false,
-    "selectiveDefenseRisk": true,
-    "selectiveDefenseBadCount": 3,
-    "selectiveDefenseRiskDays": 2,
+    "selectiveDefenseRisk": false,
+    "selectiveDefenseBadCount": 2,
+    "selectiveDefenseRiskDays": 0,
     "selectivePriceRisk": true,
-    "selectiveVolatilityRisk": true,
+    "selectiveVolatilityRisk": false,
     "selectiveCreditRisk": true,
     "selectiveBreadthRisk": false,
-    "sp500Drawdown20d": -6.43,
-    "vixTermRatio": 0.99,
-    "rspSpyChange5d": 0.21
+    "sp500Drawdown20d": -6.55,
+    "vixTermRatio": 0.96,
+    "rspSpyChange5d": -0.47
   },
   "scores": {
     "panicScore": 45,
-    "peakOutScore": 32,
-    "preCrashRiskScore": 38,
+    "peakOutScore": 41,
+    "preCrashRiskScore": 36,
     "rateBearScore": 54,
     "creditStressScore": 58
   },
   "regime": {
-    "key": "selective_risk_watch",
-    "current": "危機予兆を確認中",
+    "key": "caution",
+    "current": "警戒・様子見",
     "positionJudgment": "維持",
-    "positionSizeHint": "縮小条件は2/4日。4日継続までは警戒表示のみ",
+    "positionSizeHint": "金利圧力と回復確認の弱さが残るため、無理に増やさない",
     "reasons": [
-      "S&P500の短期価格トレンドが悪化",
-      "VIXまたはVIX期間構造が悪化",
-      "HYG/IEFで信用選好が悪化"
+      "金利系の圧力が残り、VIXピークアウトや短期回復の確認が弱いです。"
     ],
     "warnings": []
   },
@@ -75,7 +73,7 @@
     "mainLabel": "売りすぎ注意",
     "confidence": "high",
     "reasons": [
-      "危機条件の継続確認中のため、買い増しを急ぎません。",
+      "現行局面は追加を急がない判定です。",
       "VIXが18以上で、直近5日も上昇しています。",
       "悲観が強い一方、底打ち確認が不足しています。",
       "金利圧力に対して回復確認が弱い状態です。",
@@ -107,12 +105,12 @@
     "us10y": {
       "series": "TREASURY_YIELD_CURVE:10 Yr",
       "source": "U.S. Treasury",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     "us10yChange": {
       "series": "TREASURY_YIELD_CURVE:10 Yr",
       "source": "U.S. Treasury",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     "usdjpy": {
       "series": "USDJPY_ECB_REFERENCE",
@@ -127,12 +125,12 @@
     "realYield": {
       "series": "TREASURY_REAL_YIELD_CURVE:10 Yr",
       "source": "U.S. Treasury",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     "yieldCurve": {
       "series": "TREASURY_YIELD_CURVE:10 Yr-2 Yr",
       "source": "U.S. Treasury",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     "oilDeviation": {
       "series": "YAHOO:CL=F",
